@@ -1,0 +1,54 @@
+# Node
+node_modules/
+.pnpm-store/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# Env & secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.secrets/
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+supabase/.env
+
+# Vercel
+.vercel/
+
+# Python (economics model, tooling)
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.python-version
+
+# Test & coverage
+coverage/
+.nyc_output/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Model artefacts — regenerate, don't commit
+docs/economics/out.json
