@@ -67,6 +67,13 @@ sourced inputs, and the assumptions that decide the answer.
 python3 docs/economics/edge-model.py
 ```
 
+## Design
+
+[docs/design/wasta-news.md](docs/design/wasta-news.md) — the home-screen news block
+and its four secondary screens, with the byte budgets that constrain them.
+Clickable prototype: [docs/design/wasta-news/index.html](docs/design/wasta-news/index.html)
+(open it in a browser; single file, no dependencies).
+
 ## Testing
 
 [docs/testing-strategy.md](docs/testing-strategy.md) — the assertions that
