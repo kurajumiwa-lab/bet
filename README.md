@@ -69,10 +69,17 @@ python3 docs/economics/edge-model.py
 
 ## Design
 
-[docs/design/wasta-news.md](docs/design/wasta-news.md) — the home-screen news block
-and its four secondary screens, with the byte budgets that constrain them.
-Clickable prototype: [docs/design/wasta-news/index.html](docs/design/wasta-news/index.html)
-(open it in a browser; single file, no dependencies).
+Two prototypes, each a single self-contained HTML file with no dependencies —
+open either in a browser, or serve `docs/design/` and browse both.
+
+- [docs/design/wasta-discovery.md](docs/design/wasta-discovery.md) — the lower
+  homepage as a **discovery dashboard**: desktop navigates, discover finds,
+  network engages. [Prototype](docs/design/wasta-discovery/index.html) — toggle
+  *New network / Established* to see why geography cannot be the primary feed at
+  launch.
+- [docs/design/wasta-news.md](docs/design/wasta-news.md) — the magazine layer
+  (now Layer 3): news block plus four secondary screens and their byte budgets.
+  [Prototype](docs/design/wasta-news/index.html)
 
 ## Testing
 
